@@ -1,82 +1,161 @@
-# Hi, I'm Ashish 👋
-<!-- <p align="left"> <img src="https://komarev.com/ghpvc/?username=Ashishpal438&label=Profile%20views&color=0e75b6&style=flat" alt="Ashishpal438" /> </p> -->
+# Hi, I'm Ashish Kumar Pal 👋
 
+### React Native Engineer | TypeScript | Mobile & Full-Stack Development
 
-I am a passionate Software Engineer with 3 years of professional experience, I specialize in crafting robust and scalable solutions using React and React Native. My journey involves delving into the world of computer science, exploring new ideas, and sharing my insights with the community.
+Software Engineer with **4.5+ years of professional experience** building scalable mobile and web applications. I specialize in React Native and TypeScript, with hands-on experience in native mobile integrations, application architecture, performance optimization, and backend development.
 
-## 🚀 About Me
+I enjoy solving complex engineering problems, building reliable products, and taking ownership of features from development to production.
 
-- 👀 I’m interested in Web3.
-- 🌱 I’m currently working as a Fullstack Engineer. 
-- 💞️ I’m looking to collaborate on Mobile and Web projects.
-- 📫 How to reach me ashishpal438@gmail.com
+---
 
-<!-- ### Feel Free to Contact me..... -->
+## 🧑‍💻 Engineering Profile
 
-<h3 align="center">Feel Free to Contact me.....</h3>
-<p align="center">
-        <a href="https://github.com/Ashishpal438"><img alt="github" width="10%" style="padding:5px"
-                        src="https://img.icons8.com/clouds/100/000000/github.png" /></a>
-        <a href="https://www.linkedin.com/in/ashish-kumar-pal-2a6954188/"><img alt="linkedin" width="10%" style="padding:5px"
-                        src="https://img.icons8.com/clouds/100/000000/linkedin.png" /></a>
-        <a href="https://twitter.com/coderrmann"><img alt="twitter" width="10%" style="padding:5px"
-                        src="https://i.pinimg.com/originals/2d/56/d9/2d56d904b055625cc83afae9db3b7f57.png" /></a>
+- 📱 Focused on building cross-platform mobile applications using React Native.
+- ⚡ Experienced in application performance, debugging, and native integrations.
+- 🔗 Hands-on experience with REST APIs, backend services, and database integrations.
+- 🏥 Experience building healthcare and digital health applications.
+- 🛠️ Interested in mobile architecture, system design, and scalable software engineering.
+- 📫 Reach me at **[ashishpal438@gmail.com](mailto:ashishpal438@gmail.com)**
+
+---
+
+## 🛠️ Technical Skills
+
+### Mobile Development
+<p>
+  <img src="https://skillicons.dev/icons?i=react,android,apple" />
 </p>
-<h3 align="center">Languages and Tools:</h3>
-<p align="center ">  <a href="https://git-scm.com/" target="_blank">
-                        <img
-                        src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40"
-                        height="40" /> </a> <a href="https://www.w3.org/html/" target="_blank"> <img
-                        src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg"
-                        alt="html5" width="40" height="40" /> </a> 
-                        <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img
-                        src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
-                        alt="javascript" width="40" height="40" /> </a> <a href="https://postman.com" target="_blank">
-                <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40"
-                        height="40" /> </a> <a href="https://reactjs.org/" target="_blank"> <img
-                        src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg"
-                        alt="react" width="40" height="40" /> </a><img
-                src="https://w7.pngwing.com/pngs/925/447/png-transparent-express-js-node-js-javascript-mongodb-node-js-text-trademark-logo.png"
-                alt="express" width="40" height="40" /> </a> <a href="https://www.mongodb.com/" target="_blank"> <img
-                        src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg"
-                        alt="mongodb" width="40" height="40" /> </a> <a href="https://nodejs.org" target="_blank"> <img
-                        src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg"
-                        alt="nodejs" width="40" height="40" /> </a> <a href="https://reactjs.org/" target="_blank"> <img
-                        src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg"
-                        alt="react" width="40" height="40" /> </a> 
-                        <a href="https://redux.js.org" target="_blank"> <img
-                        src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg"
-                        alt="redux" width="40" height="40" /> </a>
-                        <a href="https://www.postgresql.org" target="_blank"> 
-                        <img src="https://res.cloudinary.com/nico1711/image/upload/c_scale,h_30/v1598849660/postgresql_zsfd9p.png" 
-                        alt="postgres-logo"
-                        width="40" height="40"/></a>
-                        <a href="https://nextjs.org/" target="_blank"> 
-                        <img src="https://ui-lib.com/blog/wp-content/uploads/2021/12/nextjs-boilerplate-logo.png" 
-                        alt="nextjs-logo"
-                        width="40" height="40"/></a>
-                        <a href="https://reactnative.dev/" target="_blank"> 
-                        <img src="https://cdn4.iconfinder.com/data/icons/logos-3/600/React.js_logo-1024.png" 
-                        alt="react-native-logo"
-                        width="40" height="40"/></a>
-                        </p>
-<p align="center"><img
-                src="https://github-readme-stats.vercel.app/api/top-langs?username=Ashishpal438&theme=dark&hide_border=true&show_icons=true&locale=en&layout=compact"
-                alt="Ashishpal438" /></p>
-<p align="center">&nbsp;<img align="center"
-                src="https://github-readme-stats.vercel.app/api?username=Ashishpal438&show_icons=true&theme=dark&hide_border=true&locale=en"
-                alt="Ashishpal438" /></p>
-<p align="center"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Ashishpal438&theme=dark&hide_border=true"
-                alt="Ashishpal438" /></p>
-  
 
-<!-- 
-- ### 📈 GitHub Activity:
-  <a href="https://github.com/Ashishpal438/github-readme-activity-graph"><img alt="Ashishpal438's Activity Graph" src="https://activity-graph.herokuapp.com/graph?username=Ashishpal438&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true" /></a> -->
-  
+- React Native
+- React Native CLI & Expo
+- iOS & Android Development
+- Native Modules & Platform Integrations
+- Deep Linking & Push Notifications
+- Apple HealthKit & Android Health Connect
 
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,redux,html,css" />
+</p>
 
-<!---
-Ashishpal438/Ashishpal438 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- React.js & Next.js
+- TypeScript & JavaScript (ES6+)
+- Redux & Redux Toolkit
+- React Navigation
+- Responsive UI Development
+
+### Backend & Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,mysql" />
+</p>
+
+- Node.js & Express.js
+- REST API Development & Integration
+- PostgreSQL & MongoDB
+- SQL & Database Query Optimization
+
+### Tools & Engineering
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,firebase,figma,androidstudio,stackoverflow" />
+</p>
+
+- Git & GitHub
+- Xcode & Android Studio
+- Gradle & Build Configuration
+- Postman
+- Firebase
+- Debugging & Performance Profiling
+- Application Monitoring & Crash Analysis
+
+---
+
+## 🚀 Selected Engineering Work
+
+My professional experience includes building and maintaining production applications, particularly in healthcare and mobile technology.
+
+### 01. Healthcare & Digital Health Applications
+
+**Tech:** React Native, TypeScript, REST APIs, iOS, Android
+
+- Developed and maintained cross-platform healthcare applications.
+- Integrated Apple HealthKit and Android Health Connect for health data synchronization.
+- Implemented deep linking and push notification actions.
+- Built patient health tracking, medical reports, and data visualization features.
+- Investigated memory leaks and improved application reliability.
+
+### 02. Native Mobile Integrations
+
+**Tech:** React Native, Native APIs, iOS, Android
+
+- Worked on native platform integrations and permission management.
+- Implemented health data synchronization workflows.
+- Integrated device capabilities with React Native applications.
+- Troubleshot platform-specific build issues and SDK compatibility.
+
+### 03. Audio Recording & Healthcare Workflows
+
+**Tech:** React Native, TypeScript, Audio APIs, REST APIs
+
+- Developed audio recording workflows for healthcare applications.
+- Handled recording lifecycle and application state management.
+- Integrated recording workflows with backend services.
+- Focused on reliability and smooth user experience.
+
+### 04. Backend & API Engineering
+
+**Tech:** Node.js, Express.js, PostgreSQL, SQL
+
+- Developed and integrated REST APIs.
+- Worked with relational databases and complex SQL queries.
+- Debugged API and database integration issues.
+- Contributed to end-to-end feature development and data handling.
+
+*Note: Some of my professional work belongs to private repositories and proprietary products. The above describes my engineering experience, not publicly available source code.*
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Ashishpal438&show_icons=true&theme=github_dark&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashishpal438&layout=compact&theme=github_dark&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Ashishpal438&theme=github-dark-blue&hide_border=true" />
+</p>
+
+---
+
+## 🌱 Currently Exploring
+
+- Advanced React Native architecture
+- Native iOS and Android development
+- Mobile application performance optimization
+- System design and scalable backend architecture
+- AI-powered application development
+
+---
+
+## 🤝 Let's Connect
+
+<p align="left">
+  <a href="https://github.com/Ashishpal438">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/ashish-kumar-pal-2a6954188/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:ashishpal438@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://twitter.com/coderrmann">
+    <img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Building meaningful products. Solving real engineering problems. Learning continuously.</i>
+</p>
