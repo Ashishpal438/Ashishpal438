@@ -21,6 +21,7 @@ jobs:
           python-version: "3.12"
       - name: Refresh "Recently pushed"
         env:
+          GH_USER: Ashishpal438
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/update_readme.py
       - name: Commit if changed
