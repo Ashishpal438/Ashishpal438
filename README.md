@@ -116,14 +116,18 @@ My professional experience includes building and maintaining production applicat
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ashishpal438&show_icons=true&theme=github_dark&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashishpal438&layout=compact&theme=github_dark&hide_border=true" height="165" />
-</p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ashishpal438&theme=github-dark-blue&hide_border=true" />
-</p>
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Ashishpal438&hide_border=true&background=00000000&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E&stroke=30363D">
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=Ashishpal438&hide_border=true&background=00000000&ring=1A7F37&fire=1A7F37&currStreakLabel=1A7F37&currStreakNum=1F2328&sideNums=1F2328&sideLabels=57606A&dates=57606A&stroke=D0D7DE">
+</picture>
+<br><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ashishpal438/Ashishpal438/output/github-snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Ashishpal438/Ashishpal438/output/github-snake.svg" width="100%">
+</picture>
+</div>
 
 ---
 
