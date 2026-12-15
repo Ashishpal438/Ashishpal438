@@ -1,121 +1,104 @@
-# Hi, I'm Ashish Kumar Pal 👋
+<div align="center">
 
-### React Native Engineer | TypeScript | Mobile & Full-Stack Development
+# Ashish Kumar Pal
 
-Software Engineer with **4.5+ years of professional experience** building scalable mobile and web applications. I specialize in React Native and TypeScript, with hands-on experience in native mobile integrations, application architecture, performance optimization, and backend development.
+### Senior Full-Stack Mobile Engineer · React Native · TypeScript · Node.js
 
-I enjoy solving complex engineering problems, building reliable products, and taking ownership of features from development to production.
+I build production mobile apps for iOS and Android, along with the APIs and data layers that run them.
 
----
+<a href="https://www.linkedin.com/in/ashish-kumar-pal-2a6954188/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:ashishpal438@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://twitter.com/coderrmann"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+<img src="https://img.shields.io/badge/Experience-5%2B%20years-1A7F37?style=flat-square" alt="5+ years experience" />
+<img src="https://img.shields.io/badge/Open%20to-opportunities-0969DA?style=flat-square" alt="Open to opportunities" />
 
-## 🧑‍💻 Engineering Profile
-
-- 📱 Focused on building cross-platform mobile applications using React Native.
-- ⚡ Experienced in application performance, debugging, and native integrations.
-- 🔗 Hands-on experience with REST APIs, backend services, and database integrations.
-- 🏥 Experience building healthcare and digital health applications.
-- 🛠️ Interested in mobile architecture, system design, and scalable software engineering.
-- 📫 Reach me at **[ashishpal438@gmail.com](mailto:ashishpal438@gmail.com)**
+</div>
 
 ---
 
-## 🛠️ Technical Skills
+## About me
 
-### Mobile Development
-<p>
-  <img src="https://skillicons.dev/icons?i=react,android,apple" />
-</p>
+I'm a full-stack mobile engineer with **5+ years of professional experience** shipping cross-platform apps with React Native and TypeScript, backed by Node.js services and SQL/NoSQL databases. Most of my recent work is in **healthcare and digital health**, where reliability, data privacy and platform integrations come first.
 
-- React Native
-- React Native CLI & Expo
-- iOS & Android Development
-- Native Modules & Platform Integrations
-- Deep Linking & Push Notifications
-- Apple HealthKit & Android Health Connect
+I own features end to end: product discussion, architecture, native integration, API design, release, and post-release monitoring.
 
-### Frontend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,redux,html,css" />
-</p>
+**What I bring to a team**
 
-- React.js & Next.js
-- TypeScript & JavaScript (ES6+)
-- Redux & Redux Toolkit
-- React Navigation
-- Responsive UI Development
-
-### Backend & Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,mysql" />
-</p>
-
-- Node.js & Express.js
-- REST API Development & Integration
-- PostgreSQL & MongoDB
-- SQL & Database Query Optimization
-
-### Tools & Engineering
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,firebase,figma,androidstudio,stackoverflow" />
-</p>
-
-- Git & GitHub
-- Xcode & Android Studio
-- Gradle & Build Configuration
-- Postman
-- Firebase
-- Debugging & Performance Profiling
-- Application Monitoring & Crash Analysis
+- **Mobile architecture.** Scalable React Native codebases with clear state management, navigation and module boundaries.
+- **Native depth.** Native modules, platform permissions, HealthKit / Health Connect, deep links, push notifications, and build tooling (Xcode, Gradle).
+- **Performance and reliability.** Memory-leak investigation, render profiling, crash analysis, and fixing platform-specific issues.
+- **Full-stack delivery.** REST APIs in Node.js / Express, PostgreSQL and MongoDB data models, and query optimisation.
+- **Ownership.** Mentoring, code reviews, and keeping production apps healthy after launch.
 
 ---
 
-## 🚀 Selected Engineering Work
+## Tech stack
 
-My professional experience includes building and maintaining production applications, particularly in healthcare and mobile technology.
-
-### 01. Healthcare & Digital Health Applications
-
-**Tech:** React Native, TypeScript, REST APIs, iOS, Android
-
-- Developed and maintained cross-platform healthcare applications.
-- Integrated Apple HealthKit and Android Health Connect for health data synchronization.
-- Implemented deep linking and push notification actions.
-- Built patient health tracking, medical reports, and data visualization features.
-- Investigated memory leaks and improved application reliability.
-
-### 02. Native Mobile Integrations
-
-**Tech:** React Native, Native APIs, iOS, Android
-
-- Worked on native platform integrations and permission management.
-- Implemented health data synchronization workflows.
-- Integrated device capabilities with React Native applications.
-- Troubleshot platform-specific build issues and SDK compatibility.
-
-### 03. Audio Recording & Healthcare Workflows
-
-**Tech:** React Native, TypeScript, Audio APIs, REST APIs
-
-- Developed audio recording workflows for healthcare applications.
-- Handled recording lifecycle and application state management.
-- Integrated recording workflows with backend services.
-- Focused on reliability and smooth user experience.
-
-### 04. Backend & API Engineering
-
-**Tech:** Node.js, Express.js, PostgreSQL, SQL
-
-- Developed and integrated REST APIs.
-- Worked with relational databases and complex SQL queries.
-- Debugged API and database integration issues.
-- Contributed to end-to-end feature development and data handling.
-
-*Note: Some of my professional work belongs to private repositories and proprietary products. The above describes my engineering experience, not publicly available source code.*
+<table>
+  <tr>
+    <td valign="top" width="25%"><b>Mobile</b></td>
+    <td valign="top">
+      <img src="https://skillicons.dev/icons?i=react,android,apple,androidstudio" alt="Mobile" /><br />
+      React Native (CLI & Expo) · iOS · Android · Native Modules · HealthKit · Health Connect · Deep Linking · Push Notifications
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Frontend</b></td>
+    <td valign="top">
+      <img src="https://skillicons.dev/icons?i=typescript,javascript,react,nextjs,redux,html,css" alt="Frontend" /><br />
+      TypeScript · JavaScript (ES6+) · React · Next.js · Redux Toolkit · React Navigation
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Backend & data</b></td>
+    <td valign="top">
+      <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mysql,mongodb,firebase" alt="Backend" /><br />
+      Node.js · Express · REST APIs · PostgreSQL · MySQL · MongoDB · Firebase
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Tooling</b></td>
+    <td valign="top">
+      <img src="https://skillicons.dev/icons?i=git,github,githubactions,postman,figma" alt="Tooling" /><br />
+      Git · GitHub Actions · Xcode · Gradle · Postman · Figma · Profiling & crash monitoring
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 📊 GitHub Statistics
+## Selected work
 
+> Most of my professional work lives in private repositories. These summaries describe what I built, not public source code.
+
+**Digital health platform** · *React Native, TypeScript, iOS, Android, REST*
+Built and maintained cross-platform patient apps covering health tracking, medical reports and data visualisation. Integrated Apple HealthKit and Android Health Connect for health data sync, and shipped deep linking and actionable push notifications.
+
+**Native integrations and platform work** · *React Native, iOS, Android native APIs*
+Wrote native bridges and permission flows for device capabilities. Resolved SDK compatibility and build issues across Xcode and Gradle so release builds stayed stable.
+
+**Clinical audio recording** · *React Native, Audio APIs, Node.js*
+Built a recording workflow that holds up through interruptions, backgrounding and app-state changes, with reliable upload to backend services.
+
+**Backend and API engineering** · *Node.js, Express, PostgreSQL*
+Designed and integrated REST APIs, wrote and tuned complex SQL, and debugged issues across the client, API and database layers.
+
+**Performance and stability** · *Profiling, memory analysis, crash monitoring*
+Tracked down memory leaks and render bottlenecks, and improved stability through crash analysis and targeted fixes.
+
+---
+
+## Recently pushed
+
+<!-- recent_pushes starts -->
+
+_Updates automatically every day from my public repos._
+
+<!-- recent_pushes ends -->
+
+---
+
+## GitHub activity
 
 <div align="center">
 <picture>
@@ -131,35 +114,18 @@ My professional experience includes building and maintaining production applicat
 
 ---
 
-## 🌱 Currently Exploring
+## Currently focused on
 
-- Advanced React Native architecture
-- Native iOS and Android development
-- Mobile application performance optimization
-- System design and scalable backend architecture
-- AI-powered application development
-
----
-
-## 🤝 Let's Connect
-
-<p align="left">
-  <a href="https://github.com/Ashishpal438">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/ashish-kumar-pal-2a6954188/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:ashishpal438@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://twitter.com/coderrmann">
-    <img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" />
-  </a>
-</p>
+- React Native New Architecture (Fabric, TurboModules)
+- Deeper native iOS and Android development
+- System design for scalable backends
+- Building AI-powered features into mobile products
 
 ---
 
-<p align="center">
-  <i>Building meaningful products. Solving real engineering problems. Learning continuously.</i>
-</p>
+<div align="center">
+
+**Open to senior mobile and full-stack roles, and to collaboration.**
+Reach me at **ashishpal438@gmail.com** or on [LinkedIn](https://www.linkedin.com/in/ashish-kumar-pal-2a6954188/).
+
+</div>
