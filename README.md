@@ -92,7 +92,8 @@ Tracked down memory leaks and render bottlenecks, and improved stability through
 
 <!-- recent_pushes starts -->
 
-_Updates automatically every day from my public repos._
+- [neetcode-submissions](https://github.com/Ashishpal438/neetcode-submissions) — My NeetCode.io problem submissions · 2026-04-27
+- [movie-browser-app](https://github.com/Ashishpal438/movie-browser-app) — A React Native application that allows users to browse movies from TMDB using… · 2024-07-28
 
 <!-- recent_pushes ends -->
 
